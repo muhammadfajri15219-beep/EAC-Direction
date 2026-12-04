@@ -1,0 +1,6 @@
+{
+  "name": "CompassLab",
+  "description": "Interactive English directions learning studio with native speaker audio, interactive city maps, and gamified quizzes based on Runner C Unit A Lesson 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

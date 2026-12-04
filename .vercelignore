@@ -1,0 +1,8 @@
+node_modules
+.tts-cache
+.playwright-cli
+.env
+.env.local
+.env.*.local
+*.log
+coverage
